@@ -1,0 +1,223 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f5f7fa;
+  padding: 30px;
+  color: #333;
+}
+
+/* Container */
+.container {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Navbar */
+.navBar {
+  background-color: #4a90e2;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 24px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+.navBar p {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.addTask {
+  background-color: white;
+  color: #4a90e2;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Display Cards */
+.display {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.progress {
+  flex: 1;
+  background-color: white;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  min-width: 200px;
+}
+
+.progress p:first-child {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.progress p:last-child {
+  color: gray;
+  margin-top: 6px;
+  letter-spacing: 0.5px;
+}
+
+/* Filter Section */
+.filter {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background-color: #eef2f5;
+  padding: 12px 20px;
+  border-radius: 6px;
+  margin-bottom: 25px;
+}
+
+.filter p {
+  font-weight: 500;
+}
+
+.filter select {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+/* Task Table */
+.task-table {
+  background-color: white;
+  border-radius: 8px;
+  overflow-x: auto;
+  overflow-y: auto;
+  max-height: 400px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+.task.header {
+  display: grid;
+  grid-template-columns: 1fr 3fr 2fr 2fr;
+  background-color: #2f3e51;
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  padding: 14px 20px;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+/* Modal Styles */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: #fff;
+  border-radius: 10px;
+  padding: 30px;
+  width: 400px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.modal h2 {
+  margin-bottom: 20px;
+  color: #2f3e51;
+}
+
+.modal label {
+  font-weight: 600;
+  display: block;
+  margin-top: 10px;
+}
+
+.modal input,
+.modal select {
+  width: 100%;
+  margin: 10px 0 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.modal-buttons button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+#cancelBtn {
+  background-color: #999;
+}
+
+#saveBtn {
+  background-color: #28a745;
+}
+
+/* Task rows */
+.task {
+  display: grid;
+  grid-template-columns: 1fr 3fr 2fr 2fr;
+  text-align: center;
+  padding: 12px 20px;
+  border-bottom: 1px solid #eee;
+  align-items: center;
+  background-color: #fff; /* ensures no hover effect */
+}
+
+/* Buttons inside rows */
+.task button {
+  margin: 0 5px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.editBtn {
+  background-color: #4caf50;
+  color: white;
+}
+
+.deleteBtn {
+  background-color: #f44336;
+  color: white;
+}

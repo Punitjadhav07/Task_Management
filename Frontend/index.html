@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Management System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Navbar -->
+    <div class="navBar">
+      <p>Task Management System</p>
+      <button class="addTask" onclick=addTask() >+ Add New Task</button>
+    </div>
+
+    <!-- Summary cards -->
+    <div class="display">
+      <div class="progress">
+        <p>0</p>
+        <p>ICEBOX</p>
+      </div>
+      <div class="progress">
+        <p>0</p>
+        <p>TODO</p>
+      </div>
+      <div class="progress">
+        <p>0</p>
+        <p>IN PROGRESS</p>
+      </div>
+      <div class="progress">
+        <p>0</p>
+        <p>DONE</p>
+      </div>
+    </div>
+
+    <!-- Filter section -->
+    <div class="filter">
+      <p>Filter by Status:</p>
+      <select name="filter" id="filter">
+        <option value="all">All Tasks</option>
+        <option value="icebox">Icebox</option>
+        <option value="todo">Todo</option>
+        <option value="inprogress">In Progress</option>
+        <option value="done">Done</option>
+      </select>
+    </div>
+
+    <!-- Task Table -->
+    <div class="task-table">
+      <div class="task header">
+        <div>ID</div>
+        <div>Task Title</div>
+        <div>Status</div>
+        <div>Actions</div>
+      </div>
+
+     
+    </div>
+  </div>
+    <script src="app.js"></script>
+</body>
+</html>
